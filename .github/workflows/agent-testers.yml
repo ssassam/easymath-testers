@@ -19,7 +19,7 @@ on:
         default: "none"
       web_url:
         description: "Address of the site or web app for the web personas (https://...)"
-        default: ""
+        default: "https://easymath.club"
       app_dir:
         description: App folder (where package.json is)
         default: demo-app
@@ -64,7 +64,7 @@ on:
         default: ""
       block_hosts:
         description: Hosts the app must not reach during tests (analytics, ads), space-separated
-        default: "app.posthog.com eu.i.posthog.com us.i.posthog.com graph.facebook.com api.mixpanel.com api2.amplitude.com"
+        default: "app.posthog.com eu.i.posthog.com us.i.posthog.com graph.facebook.com api.mixpanel.com api2.amplitude.com www.googletagmanager.com www.google-analytics.com region1.google-analytics.com pagead2.googlesyndication.com googleads.g.doubleclick.net"
       record_video:
         description: Record each phone's screen (encrypted with the results)
         type: boolean

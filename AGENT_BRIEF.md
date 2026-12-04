@@ -41,15 +41,28 @@ Web (the site in the phone's browser)
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
 
-## What to check (adapt to your app)
-1. First launch and onboarding until the main screen.
+## The site: EasyMath Club (https://easymath.club)
+A math practice site for parents of 6 to 11 year olds, in English, French and Arabic.
+- Sign up with "Create account" and an e-mail like `success+<persona>@simulator.amazonses.com`,
+  any 8+ character password. Do NOT use "Continue with Google" (out of scope).
+- Children are added and switched from the top header (the round avatars and "Add Child").
+- Main areas (left menu, or the menu button on phones): Generator (printable worksheets as PDF),
+  Train (games: Math Adventure, Speed Challenge, Times tables, My Mistakes, "How to solve it" lessons),
+  Analytics (tabs Overview / Progress / Operations), Calendar (day view and "Plan practice" tab).
+- The language switch (EN / FR / العربية) is at the bottom of the menu.
+- Out of scope: the contact form (it has a human check), the parent PIN for grading, PDF content.
+
+## What to check
+1. Sign-up until the main screen, then adding a child from the header.
 2. The persona's goal (personas.json, `goal`).
-3. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
-   large text sizes, dark mode contrast.
-4. Error and empty states: no network answer, empty lists, wrong input.
-5. Accessibility: when `screen.py` ends with an `accessibility check` line (controls with no
-   name, touch targets under 48 dp / 44 pt), look at those controls on the screenshot. Report
-   each kind once, with the screens where you saw it: minor, unless it stops a task.
+3. Layout on THIS phone: cut or overlapping text, content wider than the screen (side scrolling),
+   buttons hidden behind the keyboard or the browser bar, things that need too much scrolling.
+4. Language: every visible text in the persona's language once switched; in Arabic, right to left
+   everywhere and numbers/equations still readable (e.g. "15 ÷ 3 = 5" not reversed).
+5. Games and lessons: answers accepted, progress saved after going back, sounds/voice buttons work.
+6. Error and empty states: wrong input, a child with no data yet.
+7. Accessibility: when `screen.py` ends with an `accessibility check` line, look at those controls.
+   Report each kind once: minor, unless it stops a task.
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
